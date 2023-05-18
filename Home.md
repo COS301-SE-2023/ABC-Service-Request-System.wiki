@@ -53,11 +53,11 @@ Client:
 * Change requests regarding the ticket
 
 ### Technology Stack and Development Tools
-Angular
-NodeJs
-MongoDB
-TensorFlow and Keras
-Heroku (Free deployment)
+* Angular
+* NodeJs
+* MongoDB
+* TensorFlow and Keras
+* Heroku (Free deployment)
 
 
 ### User Interaction
