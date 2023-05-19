@@ -53,9 +53,10 @@ Client:
 * Change requests regarding the ticket
 
 ### Technology Stack and Development Tools
-* Angular
-* NodeJs
-* MongoDB
+* MongoDB (M)
+* Express (E)
+* Angular (A)
+* NodeJs  (N)
 * TensorFlow and Keras
 * Heroku (Free deployment)
 
