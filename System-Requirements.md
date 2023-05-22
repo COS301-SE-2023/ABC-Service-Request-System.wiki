@@ -24,3 +24,7 @@
 ## Use Case Diagram
 
 ![UseCases drawio](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/e5a2ca11-b126-4559-a8b5-0cade30c4a11)
+
+## Class Diagram
+
+![classdiagram](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/4343f26b-3581-46a2-8cfd-cfdaf1f5b9f7)
