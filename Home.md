@@ -97,6 +97,7 @@ User Settings and Profile Management:
 * Heroku 
 
 ## Branching Strategy
-###Gitflow
+Gitflow
+
 <img width="407" alt="2021-10-21-will" src="https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/5a048af9-3637-47ef-8a4f-fd1fda2ccb91">
 
