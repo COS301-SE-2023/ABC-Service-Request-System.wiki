@@ -31,4 +31,7 @@ Wireframing has been a vital part of our project, providing a clear blueprint fo
 ![wallpaper](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/91dc0770-9767-483d-942e-f4f17d1df511)
 
 # App Name
-* HyperionTech
+* LUNA
+
+# Logo
+![moon-2](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/0b06fe0c-6e4e-4b58-a907-d59796b68216)
