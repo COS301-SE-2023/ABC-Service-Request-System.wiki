@@ -1,5 +1,5 @@
 ## Introduction
-This wiki serves as a comprehensive guide and documentation for the HyperionTech Ticketing System developed by HyperionTech. The ticketing system is a powerful management tool designed to streamline customer service requests and project tracking within our creative digital agency.
+This wiki serves as a comprehensive guide and documentation for the HyperionTech Ticketing System, LUNA developed by HyperionTech. The ticketing system is a powerful management tool designed to streamline customer service requests and project tracking within our creative digital agency.
 
 As the demand for our services continues to grow, it has become increasingly challenging to manage multiple projects efficiently and effectively. To address this, our team has developed a robust ticketing system that enables us to collect client requirements, allocate work among different teams, track project progress, and ensure seamless collaboration across departments.
 
