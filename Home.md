@@ -62,3 +62,37 @@ Client:
 
 
 ### User Interaction
+Account Creation and Login:
+* The management team creates user accounts for team members.
+* Users receive an email with an authorization code to verify their identity.
+* Users log in to the system using their email and password.
+
+Ticket Creation and Assignment:
+* The functional team gathers client requirements and creates a ticket for the project.
+* The ticket is assigned to a group and then to an individual within the technical team.
+* The AI subsystem can recommend the most suitable technical team members based on skills and efficiency.
+
+Ticket Workflow:
+* The assigned technical team member works on the ticket, changing its status to "In Progress."
+* If the technical team member has any inquiries, they write a note on the ticket and assign it back to the functional team member.
+* The functional team member addresses the inquiry, writes a note, and reassigns the ticket back to the technical team member.
+
+Testing and Approval:
+* Once development is complete, the ticket is assigned to a functional team member for testing.
+* If errors are identified, the ticket is returned to the technical team member for corrections.
+* After successful testing, a test evidence document is uploaded, and the ticket is assigned to a management team member for final confirmation.
+* The management team member marks the ticket as complete.
+
+Change Requests:
+* If a client requests changes on a completed ticket, a new ticket is created referencing the original ticket.
+
+Notifications:
+* Users receive email notifications when a ticket is updated or when a deadline is approaching.
+* Users can view new notifications upon logging in to the system.
+
+Time and Expense Tracking:
+* Users log their work hours for each project, ensuring accurate billing and resource allocation.
+* The management team can view each user's hours and projects they are involved in.
+
+User Settings and Profile Management:
+* Users can update their non-vital information, such as passwords and contact details.
