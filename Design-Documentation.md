@@ -24,7 +24,8 @@
 ## Analytics filter
 ![Analytics_Filter](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/68370ff7-fe15-4219-9ec0-f2c8c45caecc)
 
-In conclusion, wireframing has been a vital part of our project, providing a clear blueprint for design and development, and facilitating collaboration. Its importance in user experience and interface understanding is undeniable. We've seen the benefits of an iterative approach, with regular testing and feedback refining the design and enhancing the product's quality. The wireframe is used as a guide, not the final design; it forms the base for adding graphical elements and interactions. 
+## Conclusion
+Wireframing has been a vital part of our project, providing a clear blueprint for design and development, and facilitating collaboration. Its importance in user experience and interface understanding is undeniable. We've seen the benefits of an iterative approach, with regular testing and feedback refining the design and enhancing the product's quality. The wireframe is used as a guide, not the final design; it forms the base for adding graphical elements and interactions. 
 
 # Colour scheme
 ![wallpaper](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/91dc0770-9767-483d-942e-f4f17d1df511)
