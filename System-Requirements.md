@@ -12,11 +12,15 @@
 * Search and Filtering: The ability to search and filter tickets based on various criteria, such as ticket number, user, priority, status, and date range
 
 ## Non-Functional Requirements
-Performance: The system should be able to handle a high volume of users and requests without having to experience issues like system crashes or slow response times.
-Reliability: the system should be available 24/7 with little to no downtime.
-Scalability: the system should be able to handle a growing number of users and requests on the platform.
-Security: The system should be secure so that the confidentiality of ticket data, user accounts, and communications is not compromised.
-Usability: the system should be simple and easy to use, it should have an intuitive interface so that the time spent on training or support can be minimized.
-Maintainability: the system should be easy to maintain, with clear documentation, modular design, and proper coding practices to support any updates or enhancements made in the future.
-Interoperability:  the system should be able to interoperate with other systems such as email or chat.
-Compliance: the system should comply with relevant industry standards and practices.
+* Performance: The system should be able to handle a high volume of users and requests without having to experience issues like system crashes or slow response times.
+* Reliability: the system should be available 24/7 with little to no downtime.
+* Scalability: the system should be able to handle a growing number of users and requests on the platform.
+* Security: The system should be secure so that the confidentiality of ticket data, user accounts, and communications is not compromised.
+* Usability: the system should be simple and easy to use, it should have an intuitive interface so that the time spent on training or support can be minimized.
+* Maintainability: the system should be easy to maintain, with clear documentation, modular design, and proper coding practices to support any updates or enhancements made in the future.
+* Interoperability:  the system should be able to interoperate with other systems such as email or chat.
+* Compliance: the system should comply with relevant industry standards and practices.
+
+## Use Case Diagram
+
+![UseCases drawio](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/e5a2ca11-b126-4559-a8b5-0cade30c4a11)
