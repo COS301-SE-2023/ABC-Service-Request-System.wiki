@@ -52,15 +52,6 @@ Client:
 * Communicates with the Functional Team about the requirements
 * Change requests regarding the ticket
 
-### Technology Stack and Development Tools
-* MongoDB (M)
-* Express (E)
-* Angular (A)
-* NodeJs  (N)
-* TensorFlow and Keras
-* Heroku (Free deployment)
-
-
 ### User Interaction
 Account Creation and Login:
 * The management team creates user accounts for team members.
@@ -96,3 +87,11 @@ Time and Expense Tracking:
 
 User Settings and Profile Management:
 * Users can update their non-vital information, such as passwords and contact details.
+
+## Technology Stack and Development Tools
+* MongoDB (M)
+* Express (E)
+* Angular (A)
+* NodeJs  (N)
+* TensorFlow and Keras
+* Heroku (Free deployment)
