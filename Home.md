@@ -94,4 +94,4 @@ User Settings and Profile Management:
 * Angular (A)
 * NodeJs  (N)
 * TensorFlow and Keras
-* Heroku (Free deployment)
+* Heroku 
