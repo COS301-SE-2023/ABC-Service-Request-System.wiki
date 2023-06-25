@@ -1,16 +1,16 @@
 # Architectural Strategies
-## N-Tiered Architecture:
+## N-Tiered Architecture
 * Divides the application into multiple layers with specific responsibilities.
 * Common tiers include the presentation/UI layer, business logic layer, and data access layer.
 
-## MVC (Model-View-Controller):
+## MVC (Model-View-Controller)
 * Separates the application logic into three interconnected components:
 > * Model: Represents data and business logic.
 > * View: Handles presentation layer and user interface.
 > * Controller: Manages data flow and interactions between the model and view.
 > * Enhances modularity, maintainability, and testability.
 
-## Microservices:
+## Microservices
 * Builds the application as a collection of small, independent services.
 * Each service focuses on a specific business capability.
 * Services can be deployed and scaled independently.
@@ -46,12 +46,12 @@
 # Technology Choices:
 ## The MEAN stack
 1. MongoDB:
-* MongoDB is a NoSQL database that offers flexibility in data modeling and scalability. It stores data in a JSON-like format (BSON) and provides rich querying capabilities.
+> * MongoDB is a NoSQL database that offers flexibility in data modeling and scalability. It stores data in a JSON-like format (BSON) and provides rich querying capabilities.
 2. Express.js 
-* Express.js is a web application framework for Node.js. It provides a minimalist and flexible approach to building web applications and APIs. Express.js simplifies routing, middleware management, and request handling, making it well-suited for creating server-side components in our architecture.
+> * Express.js is a web application framework for Node.js. It provides a minimalist and flexible approach to building web applications and APIs. Express.js simplifies routing, middleware management, and request handling, making it well-suited for creating server-side components in our architecture.
 3. Angular:
-* Angular is used for building dynamic and interactive web applications. It follows the MVC architectural pattern and provides a declarative approach to building user interfaces. Angular simplifies data binding, dependency injection, and component-based development, enhancing code maintainability and reusability.
+> * Angular is used for building dynamic and interactive web applications. It follows the MVC architectural pattern and provides a declarative approach to building user interfaces. Angular simplifies data binding, dependency injection, and component-based development, enhancing code maintainability and reusability.
 4. Node.js:
-* Node.js is a runtime environment that allows JavaScript to run on the server-side. It provides an event-driven, non-blocking I/O model, making it efficient for handling concurrent requests. Node.js is known for its scalability and high performance, making it a good fit for building the backend components of your application.
+> * Node.js is a runtime environment that allows JavaScript to run on the server-side. It provides an event-driven, non-blocking I/O model, making it efficient for handling concurrent requests. Node.js is known for its scalability and high performance, making it a good fit for building the backend components of your application.
 
 
