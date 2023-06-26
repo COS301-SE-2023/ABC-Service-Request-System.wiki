@@ -26,7 +26,7 @@
 6. Dashboard
 ![dashboard](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/79ad93e3-b579-46f2-858b-53e6ffbd412b)
 
-7. A user can create a ticket (Sidebar)
+7. A user can create a ticket (Sidebar) and search for a ticket (Search bar)
 ![createticket](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/ffa23c57-6e92-47cb-ac09-453669d36e55)
 
 8. This will be added to the tickets in the dashboard. A user can view any ticket by clicking on it.
