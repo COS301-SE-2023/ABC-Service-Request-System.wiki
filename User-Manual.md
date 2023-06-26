@@ -20,8 +20,12 @@
 
 ![accountactivation](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/89739ef8-2745-479d-ba3c-1988e1e8dd2c)
 
-5. Login with valid credentials
+5. Login with valid credentials 
+![login](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/826fbeea-7aa2-44c4-a8c7-b170bba8146e)
 
+6. Dashboard
 ![dashboard](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/79ad93e3-b579-46f2-858b-53e6ffbd412b)
+
+
 
 
