@@ -9,7 +9,7 @@
 1. Open the application in the browser (http://localhost:4200/)
 
 <div align="center">
-    <img src="https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/d79a8ba5-6a48-4f81-a168-c488211e03c8" height="400" width="750">
+    <img src="https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/d79a8ba5-6a48-4f81-a168-c488211e03c8" height="500" width="1000">
     <p>Open the application in the browser (http://localhost:4200/)</p>
 </div>
 
