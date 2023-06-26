@@ -3,6 +3,9 @@
 * Group related components, services, and models in separate folders.
 * Use meaningful and descriptive names for files.
 
+📁 Frontend
+📁 Backend
+
 # Import Statements
 Import statements should be organized in the following order:
 1. Angular core modules
