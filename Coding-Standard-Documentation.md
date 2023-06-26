@@ -57,6 +57,16 @@ Import statements should be organized in the following order:
 * Write tests for each API route to ensure proper functionality.
 * Handle different response scenarios (success, errors) and assertions accordingly.
 
+# Authentication and Authorization
+* Define guidelines for implementing authentication and authorization mechanisms.
+* Ensure sensitive user information (e.g., passwords, tokens) is handled securely.
+* Follow security best practices for token-based authentication (e.g., JWT).
+
+# Version Control and Collaboration
+* Define guidelines for using version control systems (e.g., Git) and branching strategies.
+* Establish code review practices to ensure code quality and share knowledge among team members.
+* Encourage the use of meaningful commit messages and adhere to commit message conventions.
+
 # Miscellaneous
 * Use consistent indentation and follow the chosen coding style guide (e.g., 2 spaces, 4 spaces, or tabs).
 * Write code with readability and maintainability in mind.
