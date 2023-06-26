@@ -1,7 +1,7 @@
 # How to run the app
 1. Download the code for our project on the homepage of this repository.
-2. Open a new terminal in the frontend directory and type npm install (Terminal 1).
-3. Open another terminal in the backend directory and type npm install (Terminal 2).
+2. Open a new terminal in the frontend directory (cd frontend) and type npm install (Terminal 1).
+3. Open another terminal in the backend directory (cd backend) and type npm install (Terminal 2).
 4. In Terminal 1 type ng serve to run the frontend.
 5. In Terminal 2 type npm start to run the backend.
 
