@@ -43,7 +43,7 @@
 > * Security requirements: The system has specific security requirements, such as encryption, access control.
 
 
-# Technology Choices:
+# Technology Choices
 ## The MEAN stack
 1. MongoDB:
 > * MongoDB is a NoSQL database that offers flexibility in data modeling and scalability. It stores data in a JSON-like format (BSON) and provides rich querying capabilities.
@@ -54,4 +54,10 @@
 4. Node.js:
 > * Node.js is a runtime environment that allows JavaScript to run on the server-side. It provides an event-driven, non-blocking I/O model, making it efficient for handling concurrent requests. Node.js is known for its scalability and high performance, making it a good fit for building the backend components of your application.
 
-
+# Conclusion
+The MEAN stack, which stands for MongoDB, Express.js, AngularJS, and Node.js, is a full-stack JavaScript solution that helps in developing fast, robust, and maintainable web applications. It's suitable for N-tier MVC (Model-View-Controller) microservice architecture due to a number of reasons:
+1. Language Consistency: the entire stack is JavaScript-based, it maintains consistency across all layers of an application. This is beneficial for developers, as they can work seamlessly across different parts of the stack without needing to switch languages or understand different programming paradigms.
+2. Separation of Concerns: The MEAN stack can be mapped neatly to the MVC architecture. MongoDB acts as the model, AngularJS as the view, and Express.js/Node.js as the controller. This clear separation aids in implementing N-tier architecture, where different responsibilities are divided among different tiers.
+3. Microservices Ready: Node.js is ideal for developing lightweight, high-performing microservices. Node.js apps can be containerized using technologies like Docker and orchestrated with Kubernetes, allowing for easy scaling, load balancing, and other benefits of microservice architecture.
+4.Scalability and Performance: Node.js is known for its event-driven, non-blocking I/O model, which makes it lightweight and efficient, perfect for data-intensive real-time applications. MongoDB is also horizontally scalable, allowing your database to grow as needed
+5. Full Stack Development: With the MEAN stack, you can take care of everything from the front-end to the back-end, to database and even debugging. This can be extremely efficient and cost-effective for the development process.
