@@ -1,25 +1,31 @@
 ## Functional Requirements
-* Ticket Creation: The ability to create a ticket.
-* Ticket Specification: The ability to specify the details of the ticket.
-* Ticket Assignment: The ability to assign tickets to a specific user or team based on their relevant expertise, workload, and availability.
-* Ticket Prioritization: The system should allow users to set the priority of their tickets, to help support staff prioritize their work and resolve 
-  critical issues quickly.
-* Ticket Viewing: The ability to view the details of the ticket.
-* Ticket Updating: The ability to update the specifications and details of the ticket when the need arises.
-* Ticket Tracking: The ability to track the status of each ticket, including which user it was assigned to, its current status, and any notes or updates
-* Ticket Resolution: The ability to resolve tickets and mark them as completed or closed.
-* Ticket Collaboration: The ability for users to collaborate on tickets with one another, by adding comments, notes, or attachments, to ensure that 
-  everyone involved is up to date.
-* Ticket History: The system should maintain a history and audit trail of all ticket-related activities, to ensure accountability, compliance, and 
-  auditability.
-* User Management: The ability to create, manage and delete user accounts, set roles, and permissions, and define access levels. The ability to create, 
-  manage and delete client accounts.
-* User Authentication: The system should require users to authenticate themselves, to ensure that only authorized users can create, view, or modify 
-  tickets.
-* User Group Assignment: The ability to assign and remove users from their respective groups.
-* User Profile Editing: The ability to edit details of a users' profile.
-* User Role Assignment: The ability to assign users' a certain role.
-* Notifications: The ability to notify users when they have been assigned a new ticket or when a ticket's status has been updated.
+* Ticket Creation: The ability of a functional user to create a ticket.
+* Ticket Specification: The ability of a functional user to specify the details of the ticket.
+* Ticket Assignment: The ability of a functional user to assign tickets to a specific user or team based on their relevant expertise, workload, and 
+  availability.
+* Ticket Prioritization: The system should allow functional users to set the priority of their tickets, to help support staff prioritize their work and 
+  resolve critical issues quickly. Priority can be low, medium or high
+* Ticket Viewing: The ability of any user to view the details of the ticket, when a user clicks on a ticket they will have a full view of the ticket and 
+  its necessary details.
+* Ticket Updating: The ability of a functional user to update the specifications and details of the ticket when the need arises, and when these changes 
+  are made the users assigned to the ticket are notified.
+* Ticket Tracking: The ability of any user to track the status of each ticket, including which user it was assigned to, its current status, and any notes 
+  or updates
+* Ticket Resolution: The ability of a management user to resolve tickets and mark them as done, active or waiting approval .
+* Ticket Collaboration: The ability for functional and technical users to collaborate on tickets with one another, by communicating via internal notes or 
+  adding attachments (images, files and pdfs), to ensure that everyone involved is up to date.
+* Ticket History: The system should maintain a history and audit trail of all ticket-related activities, to ensure accountability, compliance, and auditability.
+
+* User Management: The ability of management users to create, manage and delete user accounts, set roles, and permissions. The ability to create, manage 
+  and delete client accounts.
+* User Authentication: The system requires users to authenticate themselves, when an account is created the email linked to the account is sent an 
+  authentication email.
+* User Group Assignment: The ability of management users to assign and remove users from their respective groups.
+* User Profile Editing: The ability to edit certain details of a users' profile. Such as name, surname and profile picture
+* User Role Assignment: The ability of management users to assign users' a certain role. Users are able to have multiple roles.
+* Notifications: The ability to notify users when they have been assigned a new ticket, when a ticket's status has been updated or  internal notes have 
+  been added.
+
 
 ## Non-Functional Requirements
 * Performance: The system should be able to handle a high volume of users and requests without having to experience issues like system crashes or slow response times.
