@@ -30,7 +30,7 @@
 4. When a user clicks activate account.
 
 <div align="center">
-    <img src="https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/89739ef8-2745-479d-ba3c-1988e1e8dd2c" height="500" width="1000">
+    <img src="https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/89739ef8-2745-479d-ba3c-1988e1e8dd2c" height="500" width="500">
     <p>Account activation</p>
 </div>
 
