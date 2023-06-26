@@ -39,6 +39,7 @@
 ![addcommentandattachment](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/e780f5f6-1ae7-4a35-ad2f-0cacea533450)
 
 11. A user can update ticket information
+
 ![updateticketinfo](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/f3ac81d7-56fd-42a3-9ab0-4b45b3a319bf)
 
 12. In the dashboard the user can see their notifications
