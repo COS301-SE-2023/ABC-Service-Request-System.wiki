@@ -17,6 +17,7 @@
 ![email](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/18ffcf41-0824-4605-9f47-8ab127db7842)
 
 4. When a user clicks activate account.
+
 ![accountactivation](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/89739ef8-2745-479d-ba3c-1988e1e8dd2c)
 
 5. Login with valid credentials
