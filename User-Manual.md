@@ -9,3 +9,18 @@
 1. Open the application in the browser (http://localhost:4200/)
 
 ![Screenshot 2023-06-26 215404](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/d79a8ba5-6a48-4f81-a168-c488211e03c8)
+
+2. If the user is an Admin or Managerial Account he/she can create other accounts (Click on create account button)
+![createaccount](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/f3144d32-cf19-4de5-9f50-f10f43269825)
+
+3. The new user will be sent an email where they can reset their password. 
+![email](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/18ffcf41-0824-4605-9f47-8ab127db7842)
+
+4. When a user clicks activate account.
+![accountactivation](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/89739ef8-2745-479d-ba3c-1988e1e8dd2c)
+
+5. Login with valid credentials
+
+![dashboard](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/79ad93e3-b579-46f2-858b-53e6ffbd412b)
+
+
