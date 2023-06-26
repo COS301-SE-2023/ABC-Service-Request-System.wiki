@@ -37,7 +37,7 @@
 5. Login with valid credentials will take the user to the dashboard
 
 <div align="center">
-    <img src="https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/826fbeea-7aa2-44c4-a8c7-b170bba8146e" width="500">
+    <img src="https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/826fbeea-7aa2-44c4-a8c7-b170bba8146e" height="300" width="500">
     <p>Login</p>
 </div>
 
