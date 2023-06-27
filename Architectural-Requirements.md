@@ -73,5 +73,6 @@ The MEAN stack, which stands for MongoDB, Express.js, AngularJS, and Node.js, is
 
 3. Microservices Ready: Node.js is ideal for developing lightweight, high-performing microservices. Node.js apps can be containerized using technologies like Docker and orchestrated with Kubernetes, allowing for easy scaling, load balancing, and other benefits of microservice architecture.
 
-4.Scalability and Performance: Node.js is known for its event-driven, non-blocking I/O model, which makes it lightweight and efficient, perfect for data-intensive real-time applications. MongoDB is also horizontally scalable, allowing your database to grow as needed
+4. Scalability and Performance: Node.js is known for its event-driven, non-blocking I/O model, which makes it lightweight and efficient, perfect for data-intensive real-time applications. MongoDB is also horizontally scalable, allowing your database to grow as needed
+
 5. Full Stack Development: With the MEAN stack, you can take care of everything from the front-end to the back-end, to database and even debugging. This can be extremely efficient and cost-effective for the development process.
