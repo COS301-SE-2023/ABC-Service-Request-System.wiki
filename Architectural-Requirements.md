@@ -36,7 +36,10 @@
 2. The State pattern
 > -	The State pattern, implemented in our MVC structure, allows an object to alter its behaviour when its internal state changes, leading to cleaner code and more flexible logic.
 
-![classdiagram](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/50f45c57-a0b9-4c8e-bb5c-a703af06236e)
+<p align="center">
+  <img src="https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/50f45c57-a0b9-4c8e-bb5c-a703af06236e" width="600" height="400">
+</p>
+
 
 # Architectural Constraints
 1. Client Requirements:
