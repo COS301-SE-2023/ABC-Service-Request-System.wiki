@@ -30,6 +30,14 @@
 * Testability: Support effective and automated testing of the system.
 * Interoperability: Enable seamless interaction and data exchange with other systems.
 
+# Design Patterns
+1. The Facade Pattern
+> Facade is used in our microservices, providing a simplified interface to a larger body of code. This makes our system easier to use, test, and manage. The façade is the gateway API in our system.
+2. The State pattern
+> -	The State pattern, implemented in our MVC structure, allows an object to alter its behaviour when its internal state changes, leading to cleaner code and more flexible logic.
+
+![classdiagram](https://github.com/COS301-SE-2023/ABC-Service-Request-System/assets/85990372/50f45c57-a0b9-4c8e-bb5c-a703af06236e)
+
 # Architectural Constraints
 1. Client Requirements:
 > * User interface constraints: The client may have specific user interface design guidelines or branding requirements that need to be followed.
