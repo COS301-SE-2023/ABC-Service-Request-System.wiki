@@ -1,4 +1,4 @@
-# Architectural documaentation
+# Architectural documentation
 [Architectural Document.pdf](https://github.com/COS301-SE-2023/ABC-Service-Request-System/files/12218119/Architectural.Document.pdf)
 
 
