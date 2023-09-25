@@ -30,7 +30,7 @@
 * Reliability: the system should be available 24/7 with minimal down time. Clients are able to make requests and create new projects even if they are not able to contact a consultant immediately.
 * Scalability: the system should be able to handle a growing number of users and requests on the platform.
 * Security: The system should be secure so that the confidentiality of ticket data, user accounts, and communications is not compromised. User's are required to have an account created for them internally, and then they are sent a verification email where they have to change their password.
-* Usability: the system should be simple and easy to use, it should have an intuitive interface so that the time spent on training or support can be minimized. In the event a user is unable to figure something out there is a user's manual to help them.
+* Usability: the system should be simple and easy to use, it should have an intuitive interface so that the time spent on training or support can be minimized. In the event a user is unable to figure something out there is a user's manual to help them. Even those who are computer illiterate can use the system.
 * Maintainability: the system should be easy to maintain, with clear documentation, modular design, and proper coding practices to support any updates or enhancements made in the future. We have made a coding standards document to support this.
 * Interoperability:  the system should be able to interoperate with other systems such as email or video/voice chat.
 * Compliance: the system should comply with relevant industry standards and practices. i.e SLA's
