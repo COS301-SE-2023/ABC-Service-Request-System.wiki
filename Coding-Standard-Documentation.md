@@ -19,14 +19,14 @@ Import statements should be organized in the following order:
 * Component selectors should use kebab-case, e.g., app-create-account.
 
 # Variable Declarations
-* Use const for variables that do not need reassignment.
-* Use let for variables that need reassignment.
-* Declare variables with meaningful and descriptive names.
+* Use const for variables that do not need reassignment. e.g const generateToken =
+* Use let for variables that need reassignment. e.g let server = 
+* Declare variables with meaningful and descriptive names. e.g projectId
 * Avoid using single-letter variable names unless they are used in a limited scope (e.g., loop counters).
 
 # Constructor
-* Inject dependencies as parameters in the constructor.
-* Declare class properties for injected dependencies.
+* Inject dependencies as parameters in the constructor. e.g constructor(private userService: UserService)
+* Declare class properties for injected dependencies. e.g import { UserService } from 'src/services/user.service';
 
 # Template and Styles
 * Use a separate template and styles file for each component.
@@ -38,7 +38,7 @@ Import statements should be organized in the following order:
 # Methods
 * Use descriptive method names that reflect their purpose.
 * Keep methods short and focused on a single task.
-* Use comments to explain complex logic or provide additional context.
+* Use comments to explain complex logic or provide additional context. e.g //handle request abort error
 
 # Error Handling
 * Use try-catch blocks to handle synchronous errors.
