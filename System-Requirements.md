@@ -20,6 +20,9 @@
 * User Profile Editing: The ability to edit certain details of a users' profile.
 * User Role Assignment: The ability of management users to assign users' a certain role.
 * Notifications: The ability to notify users when they have been assigned a new ticket or when a ticket's status has been updated.
+* Clients should be able to make requests without having to directly contacting their consultant.
+* Clients should be able to keep track of their request's status
+* Clients should have an in-app means of contacting a consultant
 
 
 ## Non-Functional Requirements
