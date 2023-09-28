@@ -8,3 +8,4 @@
 
 
 # Performance Testing
+View our [Performance Test](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Testing_Policy.pdf)<br>
