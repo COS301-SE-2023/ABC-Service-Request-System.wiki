@@ -8,7 +8,7 @@
 
 
 # Performance Testing
-View our [Performance Test](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Testing_Policy.pdf)<br>
+View our [Performance Test](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Performance_Testing.pdf)<br>
 
 # Usability Tests
 View the [responses](https://drive.google.com/drive/u/1/folders/1WcMaaBggJhS_V5xje3Yxl0QeL-zAbEe7)<br>
