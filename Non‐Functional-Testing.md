@@ -17,7 +17,7 @@
 
 
 
-[View Our Performance Test](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Performance_Testing.pdf)
+[Performance Test on PingDom](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Performance_Testing.pdf)
 
 # Usability Tests
 View the [responses](https://drive.google.com/drive/u/1/folders/1WcMaaBggJhS_V5xje3Yxl0QeL-zAbEe7)<br>
