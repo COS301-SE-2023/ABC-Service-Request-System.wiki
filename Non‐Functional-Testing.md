@@ -11,7 +11,7 @@
 * NodePing regularly checks our websites to ensure they are up and running using HTTP.
 
 > To Monitor Application Uptime
-  To Monitor the response time of our application.
+>  To Monitor the response time of our application.
 
 
 
