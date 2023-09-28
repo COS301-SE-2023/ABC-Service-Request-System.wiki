@@ -12,7 +12,7 @@
 > To Monitor Application Uptime
 > To Monitor the response time of our application.
 
-View ou
+
 View our [Performance Test](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Performance_Testing.pdf)<br>
 
 # Usability Tests
