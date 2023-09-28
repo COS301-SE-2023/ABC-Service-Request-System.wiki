@@ -13,11 +13,11 @@
 > * To Monitor Application Uptime
 > * To Monitor the response time of our application.
 
-[Check our App Status](https://nodeping.com/reports/statusevents/check/202309282127HJ42F-15AZ0ZBM)
+[Check our App Status on NodePing](https://nodeping.com/reports/statusevents/check/202309282127HJ42F-15AZ0ZBM)
 
 
 
-View our [Performance Test](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Performance_Testing.pdf)
+[View Our Performance Test](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Performance_Testing.pdf)
 
 # Usability Tests
 View the [responses](https://drive.google.com/drive/u/1/folders/1WcMaaBggJhS_V5xje3Yxl0QeL-zAbEe7)<br>
