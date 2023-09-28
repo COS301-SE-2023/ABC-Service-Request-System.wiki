@@ -4,6 +4,7 @@
 * Passive Scanning
 * Alert Generation
 
+[OSWASP Security Testing](https://github.com/COS301-SE-2023/ABC-Service-Request-System/files/12753940/2023-09-28-ZAP-Report-.pdf)
 
 
 # Performance Testing
