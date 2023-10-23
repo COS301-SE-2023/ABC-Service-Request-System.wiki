@@ -1,3 +1,6 @@
+#Testing Policy
+View our [Testing Policy](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/Testing_Policy(1).pdf)<br>
+
 # Security Testing using OWASP ZAP
 *  Automated Spidering
 * Active Scanning
