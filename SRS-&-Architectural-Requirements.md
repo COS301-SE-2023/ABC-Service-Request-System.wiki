@@ -1,7 +1,8 @@
-# Architectural documentation
-[Architectural Document.pdf](https://github.com/COS301-SE-2023/ABC-Service-Request-System/files/12218119/Architectural.Document.pdf)
+# Architectural Documentation
+[Architectural Document](https://github.com/COS301-SE-2023/ABC-Service-Request-System/files/12218119/Architectural.Document.pdf)
 
-
+# SRS Documentation
+[SRS Document](https://github.com/COS301-SE-2023/ABC-Service-Request-System/blob/main/profilepictures/SRS.pdf)
 # Design Patterns
 1. The Facade Pattern
 > Facade is used in our microservices, providing a simplified interface to a larger body of code. This makes our system easier to use, test, and manage. The façade is the gateway API in our system.
