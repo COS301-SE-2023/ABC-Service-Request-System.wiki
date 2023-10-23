@@ -4,6 +4,7 @@ When planning our design for our system we had to do research on existing projec
 * How did they allow for customization?
 * How did they cater for collaboration?
 * How did they keep track of performance?
+* How did they automate certain things?
 
 By looking at how these features were executed we had a basic understanding of what was needed from our system. More importantly we looked at where these features were falling short of being the best, and how we could improve and use them in our system to be the best.
 
@@ -23,6 +24,6 @@ Jira made use of concepts like comments, activity feeds, notifications, Attachme
 How did they keep track of performance?
 Jira executed the concept of performance tracking very well. Their performance tracking was very detailed but when we asked people who use Jira they mentioned that it was a bit overwhelming and confusing at times. So what we did was we made a more user friendly version that still kept important metrics like burndown charts, time to first response, overdue tickets, etc.
 
-
- 
+How did they automate certain things?
+Jira made use of email automation. This is a good feature but we felt our system could use a bit more automation. We achieved this by using AI to automate the creation of to do's based on the users description of the ticket. The user still maintains the ability to make their own custom to do's but if they feel that they can't create clear and precise to do's then the AI tool is there to assist them. 
 
